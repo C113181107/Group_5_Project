@@ -494,3 +494,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 ```
 
 ---
+
+### 6. 啟動步驟
+
+1. 啟動您的 **XAMPP / Laragon / MAMP**（確保 Apache 與 MySQL 皆為啟動狀態）。
+2. 進入 phpMyAdmin，匯入或執行上述 `database.sql`。
+3. 瀏覽器開啟 `http://localhost/eco_tourism/register.php`，先註冊一組帳號。
+4. 登入後即可測試完整的 **查詢、搜尋、新增、編輯、刪除** 功能！
